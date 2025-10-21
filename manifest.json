@@ -1,0 +1,22 @@
+{
+  "name": "Omni by Zainali",
+  "version": "1.0",
+  "description": "Install or open Termux safely without root access.",
+  "launch_path": "/index.html",
+  "type": "web",
+  "developer": {
+    "name": "Zainali",
+    "email": "writerzainali@gmail.com"
+  },
+  "icons": {
+    "60": "/icon60.png",
+    "120": "/icon120.png"
+  },
+  "default_locale": "en",
+  "locales": {
+    "en": {
+      "name": "Omni by Zainali",
+      "description": "Install or open Termux safely without root."
+    }
+  }
+}

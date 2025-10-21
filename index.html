@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Omni by Zainali</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 40px; }
+    button {
+      font-size: 18px;
+      padding: 12px 20px;
+      margin: 10px;
+      border-radius: 10px;
+      border: none;
+      background: #007bff;
+      color: white;
+    }
+    button:hover { background: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>Omni by Zainali</h1>
+  <p>Install or open Termux without root</p>
+
+  <button onclick="openTermux()">Open Termux</button>
+  <button onclick="installTermux()">Install Termux</button>
+
+  <script>
+    function openTermux() {
+      // Try to open Termux if already installed
+      window.location.href = "termux://";
+      setTimeout(() => {
+        alert("If Termux didn’t open, click Install below.");
+      }, 2000);
+    }
+
+    function installTermux() {
+      // Opens Termux official page for safe download
+      window.open("https://github.com/termux/termux-app/releases/latest", "_blank");
+    }
+  </script>
+</body>
+</html>
